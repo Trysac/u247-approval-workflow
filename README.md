@@ -20,8 +20,10 @@ Purchase orders, refunds, access grants and deployments often need several appro
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-approval-workflow
+pip install "git+https://github.com/Trysac/u247-approval-workflow"
 ```
 
 ## Usage
