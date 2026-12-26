@@ -1,6 +1,6 @@
 # trysac-approval-workflow
 
-[![PyPI version](https://badge.fury.io/py/trysac-approval-workflow.svg)](https://badge.fury.io/py/trysac-approval-workflow)
+[![CI](https://github.com/Trysac/u247-approval-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u247-approval-workflow/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Pure, deterministic, multi-level approval engine.
